@@ -1,1 +1,5 @@
-# home-server-backup
+# Home Server Backup
+
+A personal tool that saves encrypted backups of my home server to my own Google Drive. It is not offered to other people.
+
+[Privacy policy](privacy.html)
